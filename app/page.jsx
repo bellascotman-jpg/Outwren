@@ -1,92 +1,111 @@
-const services = [
-  { number: "01", title: "Creative production", text: "Campaign concepts, paid social creative and video assets built to earn attention and move people to act." },
-  { number: "02", title: "Digital experiences", text: "Distinctive websites and landing pages that make your value clear and the next step effortless." },
-  { number: "03", title: "Conversion optimisation", text: "A sharper customer journey, stronger messaging and evidence-led improvements to turn more visits into value." },
-  { number: "04", title: "Growth strategy", text: "Research, positioning and practical creative direction that connects the bigger picture to the next move." },
+const channels = [
+  { name: "Meta", detail: "Facebook · Instagram", code: "01" },
+  { name: "TikTok", detail: "Discovery · Short-form video", code: "02" },
+  { name: "Google", detail: "Search · Shopping · YouTube", code: "03" },
+  { name: "Microsoft", detail: "Search · Audience network", code: "04" },
 ];
-
-const principles = [
-  ["Clarity before noise", "We find the signal in the complexity, then make it impossible to miss."],
-  ["Built around outcomes", "Good-looking is the baseline. Every decision should have a reason to exist."],
-  ["Small team. Full intent.", "Senior thinking, direct collaboration and no unnecessary layers between idea and execution."],
+const capabilities = [
+  { number: "01", title: "Social growth", description: "A clear social strategy, consistent publishing and platform-native content designed to build attention, trust and demand.", tags: ["Strategy", "Content systems", "Publishing", "Community"] },
+  { number: "02", title: "Performance advertising", description: "Paid campaigns built around the customer, the offer and the economics of the business — then measured, tested and improved.", tags: ["Meta Ads", "TikTok Ads", "Google Ads", "Microsoft Ads"] },
+  { number: "03", title: "Creative production", description: "Distinctive campaign concepts, product storytelling, social assets and short-form video made to earn attention and move people to act.", tags: ["Campaign concepts", "Video ads", "Social creative", "Ad variations"] },
+  { number: "04", title: "Conversion & retention", description: "A closer look at the moments between discovery and purchase — from stronger offers and follow-up to repeat-customer campaigns.", tags: ["Customer journey", "Retargeting", "Email & messaging", "Retention"] },
 ];
-
+const process = [
+  ["Understand", "We learn the business, its audience, offer and commercial goals before choosing a channel or creative direction."],
+  ["Find the opportunity", "We identify the strongest audience, message and customer-journey opportunities worth testing."],
+  ["Create & activate", "We develop the creative and launch an agreed channel mix with clear budgets, tracking and guardrails."],
+  ["Measure & improve", "We read the signals, learn from performance and make the next round of decisions with evidence."],
+];
+function Arrow() { return <span aria-hidden="true" className="arrow">↗</span>; }
 export default function Home() {
   return (
     <main>
-      <header className="nav shell">
-        <a className="wordmark" href="#" aria-label="Outwren home">outwren<span>®</span></a>
-        <nav aria-label="Main navigation">
-          <a href="#about">About</a>
-          <a href="#services">What we do</a>
-          <a href="#approach">Approach</a>
+      <header className="site-header wrap">
+        <a className="brand" href="#top" aria-label="Outwren home">outwren<span>®</span></a>
+        <nav className="main-nav" aria-label="Main navigation">
+          <a href="#capabilities">Capabilities</a><a href="#channels">Platforms</a><a href="#approach">Approach</a>
         </nav>
-        <a className="nav-cta" href="#contact">Start a project <span>↗</span></a>
+        <a className="header-cta" href="mailto:hello@outwren.com?subject=Let%27s%20talk%20growth">Discuss a project <Arrow /></a>
       </header>
-      <section className="hero shell">
-        <div className="eyebrow"><span className="live-dot" /> INDEPENDENT CREATIVE & DIGITAL STUDIO</div>
-        <h1>Make your<br /><em>next move</em> matter.</h1>
-        <div className="hero-bottom">
-          <p className="hero-intro">We help ambitious businesses turn attention into action through thoughtful creative, sharper digital experiences and growth built with intent.</p>
-          <a className="round-link" href="#about" aria-label="Scroll to discover">↓</a>
-          <p className="hero-index">STRATEGY&nbsp; / &nbsp;CREATIVE&nbsp; / &nbsp;GROWTH<br />WORKING EVERYWHERE</p>
+      <section className="hero wrap" id="top">
+        <div className="hero-kicker"><span className="signal" /> INDEPENDENT GROWTH & CREATIVE PARTNER</div>
+        <div className="hero-main">
+          <h1>Make attention<br /><em>mean something.</em></h1>
+          <div className="hero-aside">
+            <p>We bring social growth, performance advertising and high-impact creative together to help ambitious brands move from being seen to being chosen.</p>
+            <a className="text-link" href="#capabilities">Explore what we do <Arrow /></a>
+          </div>
         </div>
-        <div className="hero-rule"><span>INDEPENDENT BY DESIGN</span><span>EST. FOR WHAT&apos;S NEXT</span></div>
+        <div className="hero-bottomline"><span>STRATEGY / CREATIVE / PERFORMANCE</span><span>BUILT FOR WHAT&apos;S NEXT</span></div>
+        <div className="hero-art" aria-hidden="true">
+          <div className="art-orbit orbit-one" /><div className="art-orbit orbit-two" />
+          <div className="art-core"><span>OW</span></div>
+          <div className="art-label label-top">ATTENTION → ACTION</div>
+          <div className="art-label label-bottom">A MORE INTENTIONAL WAY TO GROW</div>
+          <div className="art-index">01—04</div>
+        </div>
       </section>
-      <section className="statement" id="about">
-        <div className="shell statement-inner">
-          <p className="section-label">01 / THE OUTWREN POINT OF VIEW</p>
-          <h2>Good businesses don&apos;t need more noise. They need <em>better moves.</em></h2>
-          <div className="statement-copy">
-            <p>The internet is crowded. Attention is expensive. And being good at what you do is no longer enough to stand apart.</p>
-            <p>Outwren brings strategy, creative and digital execution into one focused practice — helping businesses communicate with clarity and convert with confidence.</p>
+      <section className="intro-band" id="about">
+        <div className="wrap intro-grid">
+          <p className="eyebrow">01 / THE OUTWREN POINT OF VIEW</p>
+          <div>
+            <h2>Growth is not one big idea. It&apos;s <em>many good decisions,</em> made consistently.</h2>
+            <div className="intro-copy">
+              <p>More content is not always the answer. More ad spend is not always the answer. The work starts by understanding what will make a difference to the business and the people it wants to reach.</p>
+              <p>Outwren connects strategy, creative and campaign execution in one focused partnership — with technology doing the heavy lifting and clear thinking guiding the work.</p>
+            </div>
           </div>
         </div>
       </section>
-      <section className="services shell" id="services">
-        <div className="section-heading">
-          <p className="section-label">02 / WHAT WE DO</p>
-          <p className="section-note">A connected set of capabilities.<br />One clear direction: forward.</p>
-        </div>
-        <div className="service-list">
-          {services.map((service) => (
-            <article className="service-row" key={service.number}>
-              <span className="service-number">{service.number}</span>
-              <h3>{service.title}</h3>
-              <p>{service.text}</p>
-              <span className="service-arrow">↗</span>
+      <section className="capabilities wrap" id="capabilities">
+        <div className="section-top"><p className="eyebrow">02 / WHAT WE DO</p><p className="section-aside">One connected growth practice.<br />Built around your next move.</p></div>
+        <div className="capability-list">
+          {capabilities.map((item) => (
+            <article className="capability" key={item.number}>
+              <span className="cap-number">{item.number}</span>
+              <div className="cap-title"><h3>{item.title}</h3></div>
+              <div className="cap-detail"><p>{item.description}</p><ul>{item.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul></div>
+              <span className="cap-arrow"><Arrow /></span>
             </article>
           ))}
         </div>
       </section>
-      <section className="approach" id="approach">
-        <div className="shell approach-inner">
-          <div>
-            <p className="section-label">03 / HOW WE THINK</p>
-            <h2>Intentional<br /><em>by nature.</em></h2>
-          </div>
-          <div className="principles">
-            {principles.map(([title, text], index) => (
-              <article className="principle" key={title}>
-                <span>0{index + 1}</span>
-                <div><h3>{title}</h3><p>{text}</p></div>
-              </article>
+      <section className="platform-section" id="channels">
+        <div className="wrap">
+          <div className="section-top"><p className="eyebrow">03 / WHERE WE ACTIVATE</p><p className="section-aside">The right channel mix depends<br />on your customer and objective.</p></div>
+          <div className="platform-heading"><h2>Every platform<br />has a <em>purpose.</em></h2><p>We plan across the platforms that matter to your audience. We do not force every brand into every channel.</p></div>
+          <div className="platform-grid">
+            {channels.map((channel) => (
+              <article className="platform-card" key={channel.name}><span>{channel.code}</span><h3>{channel.name}<Arrow /></h3><p>{channel.detail}</p></article>
             ))}
           </div>
         </div>
       </section>
-      <section className="contact shell" id="contact">
-        <p className="section-label">04 / HAVE SOMETHING IN MIND?</p>
-        <h2>Let&apos;s make<br />something <em>matter.</em></h2>
-        <div className="contact-bottom">
-          <p>Tell us where you want to go.<br />We&apos;ll help you work out the next move.</p>
-          <a className="contact-link" href="mailto:hello@outwren.com">Start a conversation <span>↗</span></a>
+      <section className="approach wrap" id="approach">
+        <div className="section-top"><p className="eyebrow">04 / HOW WE WORK</p><p className="section-aside">Clear thinking.<br />Disciplined execution.</p></div>
+        <div className="approach-grid">
+          <h2>Built to learn.<br /><em>Made to move.</em></h2>
+          <div className="process-list">
+            {process.map(([title, description], index) => (
+              <article className="process-item" key={title}><span>0{index + 1}</span><div><h3>{title}</h3><p>{description}</p></div></article>
+            ))}
+          </div>
         </div>
       </section>
-      <footer className="footer shell">
-        <a className="wordmark" href="#">outwren<span>®</span></a>
-        <p>Independent thinking. Intentional execution.</p>
-        <span>© {new Date().getFullYear()} OUTWREN STUDIO</span>
+      <section className="guardrail-band">
+        <div className="wrap guardrail-inner">
+          <p className="eyebrow">TECHNOLOGY, WITH INTENTION</p>
+          <h2>AI-powered behind the scenes.<br /><em>Business-minded at every step.</em></h2>
+          <p>We use modern AI and automation to accelerate research, creative production and reporting. Every engagement is shaped by a clear strategy, brand standards and agreed approval controls.</p>
+        </div>
+      </section>
+      <section className="contact wrap" id="contact">
+        <p className="eyebrow">05 / START A CONVERSATION</p>
+        <h2>Ready for a<br />better <em>next move?</em></h2>
+        <div className="contact-row"><p>Tell us what you are building, what is getting in the way and where you want to go.</p><a className="contact-button" href="mailto:hello@outwren.com?subject=Outwren%20project%20enquiry">Talk to Outwren <Arrow /></a></div>
+      </section>
+      <footer className="footer wrap">
+        <a className="brand" href="#top">outwren<span>®</span></a><p>Independent thinking. Intentional growth.</p><span>© {new Date().getFullYear()} OUTWREN</span>
       </footer>
     </main>
   );
