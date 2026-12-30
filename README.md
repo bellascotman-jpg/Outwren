@@ -5,9 +5,9 @@ Independent creative and digital growth studio.
 **Positioning:** Outwren helps ambitious businesses turn attention into action through thoughtful creative, sharper digital experiences and growth built with intent.
 
 ## Stack
+- JavaScript (ES modules and JSX)
 - Next.js 15
 - React 19
-- TypeScript
 - Vercel (hosting and preview deployments)
 - Supabase (planned lead-inquiry storage)
 
